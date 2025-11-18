@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Explore Uganda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">Explore<span>Uganda</span></h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallerys.html">Gallery</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="Price.html">Price</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="main">
+    <div class="post" tabindex="0" role="button" aria-pressed="false" id="post1">
+
+      <div class="title">Machison Falls</div>
+      <div>
+        <p class="p2">The mighty Nile Squeezes through a narrow gorge, creating one of the most powerfull waterfalls on
+          Earth located in Western Uganda.</p>.
+      </div>
+
+      <div class="footer">
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </div>
+
+    <div class="post" tabindex="0" role="button" aria-pressed="false" id="post2">
+
+      <div class="title">Best Time to Visit Uganda</div>
+      <div>
+        <p class="p2">Uganda’s dry seasons from June to August and December to February are perfect for wildlife
+          safaris...</p>.
+      </div>
+
+      <div class="footer">
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </div>
+
+    <div class="post" tabindex="0" role="button" aria-pressed="false" id="post3">
+
+      <div class="title">The Source Of The Nile</div>
+      <div class="p2">All The Mighty Nile Start it's journey to the Mediterranean Sea in Northern Africa.Located in central region
+        of Uganda with great caltural tools.</div>
+
+      <div class="footer">
+      <a href="#" class="btn">Read More</a>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <footer>
+    <p>KINENE JOSEPH 2023-B071-22672 © 2025 Explore Uganda. All Rights Reserved.</p>
+    <center><button id="backToTop">BackToTOp</button></center>
+  </footer>
+  <script>
+    // Use event delegation for efficiency
+    const container = document.body;
+
+    // Add 'pop' on pointer enter, remove on pointer leave
+    container.addEventListener('pointerenter', (e) => {
+      const card = e.target.closest('.post');
+      if (!card) return;
+      card.classList.add('pop');
+      card.setAttribute('aria-pressed', 'true');
+    }, { capture: true });
+
+    container.addEventListener('pointerleave', (e) => {
+      const card = e.target.closest('.post');
+      if (!card) return;
+      card.classList.remove('pop');
+      card.setAttribute('aria-pressed', 'false');
+    }, { capture: true });
+    document.getElementById("backToTop").onclick = function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+  </script>
+</body>
+
+</html>

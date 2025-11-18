@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uganda Tourism — Places & Prices</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Explore<span>Uganda</span></h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallerys.html">Gallery</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="Price.html">Price</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h1>Places to Visit in Uganda & Prices</h1>
+    <button onclick="showCard()">Show Card</button>
+    <div class="container card main" id="myCard" style="display:none;">
+        <table id="tourTable">
+            <tr>
+                <th>Image</th>
+                <th>Place</th>
+                <th>Estimated Price(SHS)</th>
+            </tr>
+            <tr>
+                <td>Gorilla</td>
+                <td>Bwindi Impenetrable Forest (Gorilla Tracking)</td>
+                <td>1000000/=</td>
+            </tr>
+            <tr>
+                <td>Chimpaze</td>
+                <td>Kibale Forest (Chimp Tracking)</td>
+                <td>900000/=</td>
+            </tr>
+            <tr>
+                <td>GIraffe</td>
+                <td>Murchison Falls National Park</td>
+                <td>600000/=</td>
+            </tr>
+            <tr>
+                <td>Falamigo</td>
+                <td>Lake Bunyonyi Tour</td>
+                <td>400000/=</td>
+            </tr>
+            <tr>
+                <td>The Source</td>
+                <td>Source of the Nile – Jinja</td>
+                <td>500000/=</td>
+            </tr>
+        </table>
+
+    </div >
+    <footer>
+        <p>MUSANJE SILVER 2025-B071-10687   © 2025 Explore Uganda. All Rights Reserved.</p>
+        <center><button id="backToTop">BackToTOp</button></center>
+    </footer>
+    <script>
+function showCard() {
+  document.getElementById("myCard").style.display = "block";
+}
+ document.getElementById("backToTop").onclick = function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+</script>  
+
+</body>
+
+</html>

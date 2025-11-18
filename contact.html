@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Explore Uganda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">Explore<span>Uganda</span></h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallerys.html">Gallery</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="Price.html">Price</a></li>
+      </ul>
+    </nav>
+  </header>
+  <center>
+    <h1>Contact Us</h1>
+  </center>
+  <section class="contact main">
+
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <center><button type="submit" class="btn">Send </button></center>
+    </form>
+  </section>
+
+  <footer>
+    <p>SSUGUJJA REGAN 2025-B221-13203 © 2025 Explore Uganda. All Rights Reserved.</p>
+    <center><button id="backToTop">BackToTOp</button></center>
+  </footer>
+  <script src="script.js">
+    const emailInput = document.getElementById('email');
+    emailInput.addEventListener('focus', function () {
+      emailInput.style.border = '2px solid blue';
+    });
+    emailInput.addEventListener('blur', function () {
+      emailInput.style.border = '1px solid #ccc';
+    });
+    function validateEmail() {
+      if (!emailInput.value.includes('@')) {
+        emailInput.classList.add('invalid-input');
+      } else {
+        emailInput.classList.remove('invalid-input');
+      }
+    }
+  </script>
+  <script>
+    document.getElementById("backToTop").onclick = function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+</body>
+
+</html>
